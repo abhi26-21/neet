@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Priya's NEET 40-Day Roadmap — Target 680+</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0a0a0f;
+  --bg2: #111118;
+  --bg3: #18181f;
+  --card: #1c1c25;
+  --border: rgba(255,255,255,0.07);
+  --border2: rgba(255,255,255,0.14);
+  --gold: #f5c842;
+  --gold2: #e8a820;
+  --gold-dim: rgba(245,200,66,0.12);
+  --green: #22c55e;
+  --green-dim: rgba(34,197,94,0.1);
+  --blue: #60a5fa;
+  --blue-dim: rgba(96,165,250,0.1);
+  --red: #f87171;
+  --red-dim: rgba(248,113,113,0.1);
+  --purple: #c084fc;
+  --purple-dim: rgba(192,132,252,0.1);
+  --pink: #f472b6;
+  --pink-dim: rgba(244,114,182,0.1);
+  --text: #f0f0f5;
+  --text2: #9090a8;
+  --text3: #5a5a72;
+  --r: 12px;
+  --r2: 8px;
+  --ff: 'DM Sans', sans-serif;
+  --fd: 'Playfair Display', serif;
+  --fm: 'JetBrains Mono', monospace;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--text); font-family: var(--ff); font-size: 15px; line-height: 1.6; min-height: 100vh; overflow-x: hidden; }
+
+/* HERO */
+.hero { position: relative; padding: 80px 20px 60px; text-align: center; overflow: hidden; }
+.hero-glow { position: absolute; top: -80px; left: 50%; transform: translateX(-50%); width: 700px; height: 400px; background: radial-gradient(ellipse, rgba(245,200,66,0.13) 0%, transparent 70%); pointer-events: none; }
+.hero-grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px); background-size: 40px 40px; pointer-events: none; }
+.hero-content { position: relative; z-index: 1; max-width: 720px; margin: 0 auto; }
+.hero-eyebrow { display: inline-flex; align-items: center; gap: 8px; background: var(--gold-dim); border: 1px solid rgba(245,200,66,0.25); border-radius: 20px; padding: 6px 18px; font-family: var(--fm); font-size: 11px; font-weight: 600; color: var(--gold); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 24px; animation: fadeUp 0.6s ease both; }
+.hero-name { font-family: var(--fd); font-size: clamp(40px, 9vw, 74px); font-weight: 900; line-height: 1.05; background: linear-gradient(135deg, #fff 0%, var(--gold) 60%, var(--gold2) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 14px; animation: fadeUp 0.6s 0.1s ease both; }
+.hero-sub { font-size: 16px; color: var(--text2); margin-bottom: 36px; animation: fadeUp 0.6s 0.2s ease both; }
+.hero-stats { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; animation: fadeUp 0.6s 0.3s ease both; }
+.hero-stat { background: var(--card); border: 1px solid var(--border2); border-radius: var(--r); padding: 16px 24px; text-align: center; min-width: 90px; }
+.hero-stat-num { font-family: var(--fm); font-size: 26px; font-weight: 600; color: var(--gold); }
+.hero-stat-label { font-size: 11px; color: var(--text3); margin-top: 2px; text-transform: uppercase; letter-spacing: 1px; }
+
+/* STICKY NAV */
+.sticky-nav { position: sticky; top: 0; z-index: 100; background: rgba(10,10,15,0.92); backdrop-filter: blur(16px); border-bottom: 1px solid var(--border); padding: 0 16px; }
+.nav-inner { max-width: 1100px; margin: 0 auto; display: flex; gap: 0; overflow-x: auto; scrollbar-width: none; }
+.nav-inner::-webkit-scrollbar { display: none; }
+.nav-btn { flex: 0 0 auto; padding: 14px 18px; font-family: var(--ff); font-size: 13px; font-weight: 500; color: var(--text3); background: none; border: none; cursor: pointer; border-bottom: 2px solid transparent; transition: all 0.2s; white-space: nowrap; }
+.nav-btn:hover { color: var(--text); }
+.nav-btn.active { color: var(--gold); border-bottom-color: var(--gold); }
+
+/* MAIN */
+.container { max-width: 1100px; margin: 0 auto; padding: 0 16px 80px; }
+.section-title { font-family: var(--fd); font-size: 30px; font-weight: 700; color: var(--text); margin-bottom: 6px; }
+.section-desc { color: var(--text2); font-size: 14px; margin-bottom: 28px; }
+.page { display: none; padding-top: 40px; }
+.page.active { display: block; }
+
+/* PHASE STRIP */
+.phase-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-bottom: 36px; }
+.phase-pill { background: var(--card); border: 1px solid var(--border); border-radius: var(--r); padding: 16px 18px; cursor: pointer; transition: all 0.2s; border-left: 3px solid transparent; }
+.phase-pill:hover { transform: translateY(-2px); border-color: var(--border2); }
+.phase-pill.p1 { border-left-color: var(--blue); }
+.phase-pill.p2 { border-left-color: var(--green); }
+.phase-pill.p3 { border-left-color: var(--purple); }
+.phase-pill.p4 { border-left-color: var(--gold); }
+.phase-pill-days { font-family: var(--fm); font-size: 10px; color: var(--text3); margin-bottom: 4px; letter-spacing: 0.5px; }
+.phase-pill-title { font-size: 15px; font-weight: 600; color: var(--text); }
+.phase-pill-sub { font-size: 12px; color: var(--text2); margin-top: 2px; }
+
+/* FILTER BAR */
+.filter-bar { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 28px; }
+.filter-btn { padding: 7px 16px; border-radius: 20px; border: 1px solid var(--border); background: var(--bg3); color: var(--text2); font-family: var(--ff); font-size: 13px; cursor: pointer; transition: all 0.2s; }
+.filter-btn:hover { border-color: var(--border2); color: var(--text); }
+.filter-btn.active { background: var(--gold-dim); border-color: rgba(245,200,66,0.3); color: var(--gold); }
+
+/* PHASE SECTION */
+.phase-section { margin-bottom: 52px; }
+.phase-header-row { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+.phase-badge { width: 46px; height: 46px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-family: var(--fm); font-size: 13px; font-weight: 600; flex-shrink: 0; }
+.ph1 { background: var(--blue-dim); color: var(--blue); border: 1px solid rgba(96,165,250,0.2); }
+.ph2 { background: var(--green-dim); color: var(--green); border: 1px solid rgba(34,197,94,0.2); }
+.ph3 { background: var(--purple-dim); color: var(--purple); border: 1px solid rgba(192,132,252,0.2); }
+.ph4 { background: var(--gold-dim); color: var(--gold); border: 1px solid rgba(245,200,66,0.2); }
+.phase-info-title { font-size: 18px; font-weight: 600; color: var(--text); }
+.phase-info-sub { font-size: 13px; color: var(--text2); }
+
+/* DAY CARDS */
+.days-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+.day-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--r); overflow: hidden; transition: all 0.25s; cursor: pointer; animation: fadeUp 0.4s ease both; }
+.day-card:hover { border-color: var(--border2); transform: translateY(-2px); box-shadow: 0 8px 32px rgba(0,0,0,0.4); }
+.day-card-top { padding: 16px 18px 0; }
+.day-card-row1 { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+.day-label-small { font-family: var(--fm); font-size: 10px; color: var(--text3); letter-spacing: 1px; }
+.subject-badge { font-family: var(--fm); font-size: 10px; font-weight: 600; padding: 3px 10px; border-radius: 6px; }
+.phy-badge { background: var(--blue-dim); color: var(--blue); }
+.che-badge { background: var(--green-dim); color: var(--green); }
+.bio-badge { background: var(--red-dim); color: var(--red); }
+.rev-badge { background: var(--gold-dim); color: var(--gold); }
+.test-badge { background: var(--pink-dim); color: var(--pink); }
+.mix-badge { background: var(--purple-dim); color: var(--purple); }
+.day-title { font-size: 14px; font-weight: 600; color: var(--text); line-height: 1.4; margin-bottom: 8px; }
+.day-summary { font-size: 12px; color: var(--text2); line-height: 1.5; padding-bottom: 14px; }
+.day-divider { border: none; border-top: 1px solid var(--border); margin: 0; }
+.day-topics-list { padding: 14px 18px; display: none; }
+.day-card.open .day-topics-list { display: block; }
+.topic-item { display: flex; align-items: flex-start; gap: 8px; font-size: 12px; color: var(--text2); padding: 4px 0; line-height: 1.5; }
+.topic-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--gold); flex-shrink: 0; margin-top: 8px; }
+.day-expand { display: flex; align-items: center; justify-content: center; padding: 10px 18px; font-size: 11px; color: var(--text3); gap: 4px; }
+.day-card:hover .day-expand { color: var(--gold); }
+.exp-arr { font-size: 9px; transition: transform 0.2s; }
+.day-card.open .exp-arr { transform: rotate(180deg); }
+
+/* DAILY SCHEDULE */
+.schedule-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 18px; margin-bottom: 28px; }
+.schedule-block { background: var(--card); border: 1px solid var(--border); border-radius: var(--r); overflow: hidden; }
+.schedule-block-hdr { padding: 13px 16px; font-size: 13px; font-weight: 600; color: var(--text); background: var(--bg3); border-bottom: 1px solid var(--border); }
+.s-row { display: grid; grid-template-columns: 88px 1fr; border-bottom: 1px solid var(--border); }
+.s-row:last-child { border-bottom: none; }
+.s-time { padding: 11px 12px; font-family: var(--fm); font-size: 10px; color: var(--gold); background: var(--bg3); border-right: 1px solid var(--border); display: flex; align-items: center; font-weight: 600; line-height: 1.4; }
+.s-act { padding: 11px 13px; font-size: 13px; color: var(--text); }
+.s-note { font-size: 11px; color: var(--text3); margin-top: 2px; }
+
+/* SCORE */
+.score-hero { background: linear-gradient(135deg, var(--card), rgba(245,200,66,0.04)); border: 1px solid rgba(245,200,66,0.2); border-radius: var(--r); padding: 28px 24px; margin-bottom: 24px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; }
+.score-total { flex: 0 0 auto; }
+.score-total-num { font-family: var(--fd); font-size: 60px; font-weight: 700; color: var(--gold); line-height: 1; }
+.score-total-label { font-size: 13px; color: var(--text2); margin-top: 4px; }
+.score-breakdown { flex: 1; min-width: 220px; }
+.s-bar-row { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+.s-bar-row:last-child { margin-bottom: 0; }
+.s-subj { font-size: 13px; font-weight: 500; width: 95px; flex-shrink: 0; }
+.s-track { flex: 1; height: 8px; background: var(--bg3); border-radius: 4px; overflow: hidden; }
+.s-fill { height: 100%; border-radius: 4px; }
+.s-pts { font-family: var(--fm); font-size: 12px; color: var(--text2); min-width: 60px; text-align: right; }
+.priority-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px; margin-bottom: 24px; }
+.priority-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--r); padding: 20px; }
+.priority-title { font-size: 14px; font-weight: 600; margin-bottom: 14px; display: flex; align-items: center; gap: 8px; }
+.p-list { list-style: none; }
+.p-list li { display: flex; align-items: flex-start; gap: 10px; font-size: 13px; color: var(--text2); padding: 6px 0; border-bottom: 1px solid var(--border); line-height: 1.4; }
+.p-list li:last-child { border-bottom: none; }
+
+/* TRACKER */
+.tracker-top { background: var(--card); border: 1px solid var(--border); border-radius: var(--r); padding: 24px; margin-bottom: 24px; }
+.t-prog-bar { height: 10px; background: var(--bg3); border-radius: 5px; overflow: hidden; margin: 12px 0 8px; }
+.t-fill { height: 100%; border-radius: 5px; background: linear-gradient(90deg, var(--green), var(--gold)); transition: width 0.5s; }
+.t-labels { display: flex; justify-content: space-between; font-size: 12px; color: var(--text3); }
+.t-count { font-family: var(--fm); font-size: 28px; font-weight: 600; color: var(--gold); }
+.t-count-lbl { font-size: 13px; color: var(--text2); }
+.week-sec { margin-bottom: 24px; }
+.w-label { font-family: var(--fm); font-size: 10px; color: var(--text3); letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 10px; }
+.days-row { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+.d-cell { aspect-ratio: 1; border-radius: 8px; background: var(--bg3); border: 1px solid var(--border); display: flex; flex-direction: column; align-items: center; justify-content: center; cursor: pointer; transition: all 0.2s; font-family: var(--fm); font-size: 13px; font-weight: 600; color: var(--text3); }
+.d-cell:hover:not(.done) { border-color: var(--gold); color: var(--gold); }
+.d-cell.done { background: rgba(34,197,94,0.14); border-color: rgba(34,197,94,0.35); color: var(--green); }
+.d-tick { font-size: 8px; }
+.checklist-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 24px; }
+.checklist-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--r); padding: 20px; }
+.cl-title { font-size: 14px; font-weight: 600; color: var(--text); margin-bottom: 14px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+.c-item { display: flex; align-items: flex-start; gap: 10px; padding: 8px 0; cursor: pointer; border-bottom: 1px solid var(--border); }
+.c-item:last-child { border-bottom: none; }
+.c-box { width: 18px; height: 18px; border-radius: 4px; flex-shrink: 0; border: 1.5px solid var(--border2); display: flex; align-items: center; justify-content: center; margin-top: 2px; transition: all 0.2s; }
+.c-item.checked .c-box { background: var(--green); border-color: var(--green); }
+.c-check { display: none; font-size: 10px; color: #000; font-weight: 700; }
+.c-item.checked .c-check { display: block; }
+.c-text { font-size: 13px; color: var(--text2); line-height: 1.4; }
+.c-item.checked .c-text { color: var(--text3); text-decoration: line-through; }
+
+/* STRATEGY */
+.strategy-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+.s-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--r); padding: 22px; transition: border-color 0.2s; }
+.s-card:hover { border-color: var(--border2); }
+.s-icon { font-size: 22px; margin-bottom: 10px; }
+.s-title { font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 14px; }
+.s-list { list-style: none; }
+.s-list li { font-size: 13px; color: var(--text2); padding: 6px 0; border-bottom: 1px solid var(--border); line-height: 1.5; display: flex; gap: 8px; }
+.s-list li:last-child { border-bottom: none; }
+.s-list li::before { content: '—'; color: var(--gold); flex-shrink: 0; }
+.s-list strong { color: var(--text); font-weight: 500; }
+
+/* CALLOUT */
+.callout { background: linear-gradient(135deg, rgba(245,200,66,0.07), rgba(245,200,66,0.02)); border: 1px solid rgba(245,200,66,0.2); border-radius: var(--r); padding: 20px 24px; font-size: 14px; color: var(--text); line-height: 1.8; margin-bottom: 28px; }
+.callout strong { color: var(--gold); }
+
+/* FOOTER */
+.footer { border-top: 1px solid var(--border); padding: 32px 16px; text-align: center; color: var(--text3); font-size: 13px; }
+.footer span { color: var(--gold); }
+
+/* ANIMATIONS */
+@keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .hero { padding: 56px 16px 36px; }
+  .hero-stat { padding: 12px 16px; min-width: 78px; }
+  .hero-stat-num { font-size: 22px; }
+  .days-grid { grid-template-columns: 1fr; }
+  .score-total-num { font-size: 46px; }
+  .days-row { gap: 4px; }
+  .d-cell { font-size: 11px; }
+}
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 2px; }
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">🎯 NEET 2025 · 40-Day Mission</div>
+    <h1 class="hero-name">Priya's<br>Battle Plan</h1>
+    <p class="hero-sub">Physics · Chemistry · Biology · Complete Roadmap from Day 1 to Exam Day</p>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="hero-stat-num">40</div><div class="hero-stat-label">Days</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">680+</div><div class="hero-stat-label">Target</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">10h</div><div class="hero-stat-label">Per Day</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">400h</div><div class="hero-stat-label">Total</div></div>
+    </div>
+  </div>
+</section>
+
+<nav class="sticky-nav">
+  <div class="nav-inner">
+    <button class="nav-btn active" onclick="showPage('roadmap',this)">📅 Roadmap</button>
+    <button class="nav-btn" onclick="showPage('daily',this)">⏰ Daily Plan</button>
+    <button class="nav-btn" onclick="showPage('tracker',this)">✅ Tracker</button>
+    <button class="nav-btn" onclick="showPage('score',this)">📊 Score Map</button>
+    <button class="nav-btn" onclick="showPage('strategy',this)">💡 Strategy</button>
+  </div>
+</nav>
+
+<div class="container">
+
+<!-- ROADMAP -->
+<div id="page-roadmap" class="page active">
+  <h2 class="section-title">40-Day Roadmap</h2>
+  <p class="section-desc">Every single day planned — tap any card to expand detailed topics. Use filters below.</p>
+
+  <div class="phase-strip">
+    <div class="phase-pill p1" onclick="scrollTo2('ph1')"><div class="phase-pill-days">DAYS 1 – 12</div><div class="phase-pill-title">Foundation Sprint</div><div class="phase-pill-sub">Cover all core chapters</div></div>
+    <div class="phase-pill p2" onclick="scrollTo2('ph2')"><div class="phase-pill-days">DAYS 13 – 26</div><div class="phase-pill-title">Deep Dive</div><div class="phase-pill-sub">High-weightage chapters</div></div>
+    <div class="phase-pill p3" onclick="scrollTo2('ph3')"><div class="phase-pill-days">DAYS 27 – 36</div><div class="phase-pill-title">Revision + Mocks</div><div class="phase-pill-sub">3 full mock tests</div></div>
+    <div class="phase-pill p4" onclick="scrollTo2('ph4')"><div class="phase-pill-days">DAYS 37 – 40</div><div class="phase-pill-title">Final Assault</div><div class="phase-pill-sub">Exam day readiness</div></div>
+  </div>
+
+  <div class="filter-bar">
+    <button class="filter-btn active" onclick="filterDays('all',this)">All Days</button>
+    <button class="filter-btn" onclick="filterDays('phy',this)">⚡ Physics</button>
+    <button class="filter-btn" onclick="filterDays('che',this)">⚗️ Chemistry</button>
+    <button class="filter-btn" onclick="filterDays('bio',this)">🧬 Biology</button>
+    <button class="filter-btn" onclick="filterDays('test',this)">📝 Mock Tests</button>
+    <button class="filter-btn" onclick="filterDays('rev',this)">🔄 Revision</button>
+  </div>
+
+  <div class="phase-section" id="ph1">
+    <div class="phase-header-row"><div class="phase-badge ph1">P1</div><div><div class="phase-info-title">Phase 1 — Foundation Sprint</div><div class="phase-info-sub">Days 1–12 · Build the base across all three subjects</div></div></div>
+    <div class="days-grid" id="grid1"></div>
+  </div>
+  <div class="phase-section" id="ph2">
+    <div class="phase-header-row"><div class="phase-badge ph2">P2</div><div><div class="phase-info-title">Phase 2 — Deep Dive + High-Weightage</div><div class="phase-info-sub">Days 13–26 · Master the chapters that appear every year</div></div></div>
+    <div class="days-grid" id="grid2"></div>
+  </div>
+  <div class="phase-section" id="ph3">
+    <div class="phase-header-row"><div class="phase-badge ph3">P3</div><div><div class="phase-info-title">Phase 3 — Revision + Mock Tests</div><div class="phase-info-sub">Days 27–36 · Complete all chapters, run 3 full mocks</div></div></div>
+    <div class="days-grid" id="grid3"></div>
+  </div>
+  <div class="phase-section" id="ph4">
+    <div class="phase-header-row"><div class="phase-badge ph4">P4</div><div><div class="phase-info-title">Phase 4 — Final Assault</div><div class="phase-info-sub">Days 37–40 · Light revision, confidence, Exam Day</div></div></div>
+    <div class="days-grid" id="grid4"></div>
+  </div>
+</div>
+
+<!-- DAILY PLAN -->
+<div id="page-daily" class="page">
+  <h2 class="section-title">Daily Schedule</h2>
+  <p class="section-desc">Priya's fixed 10-hour daily schedule. Follow every day — only the subject changes per roadmap.</p>
+  <div class="callout"><strong>Golden Rule:</strong> Consistency beats intensity. Follow this schedule every single day.<br><strong>Sleep 8 hours.</strong> Memory consolidates during sleep. Sacrificing sleep = losing marks.</div>
+  <div class="schedule-grid">
+    <div class="schedule-block">
+      <div class="schedule-block-hdr">🌅 Morning Block — 4.5 Hours</div>
+      <div class="s-row"><div class="s-time">5:30 AM</div><div class="s-act">Wake up + freshen up + light breakfast<div class="s-note">No phone, no social media</div></div></div>
+      <div class="s-row"><div class="s-time">6:00–8:00</div><div class="s-act">Subject 1 — NCERT reading + notes<div class="s-note">Physics or Chemistry (concept-heavy)</div></div></div>
+      <div class="s-row"><div class="s-time">8:00–8:20</div><div class="s-act">Break — walk, water, fruits</div></div>
+      <div class="s-row"><div class="s-time">8:20–10:00</div><div class="s-act">Subject 1 — MCQ practice<div class="s-note">Minimum 40 MCQs, time yourself</div></div></div>
+      <div class="s-row"><div class="s-time">10:00–10:30</div><div class="s-act">Breakfast + rest</div></div>
+    </div>
+    <div class="schedule-block">
+      <div class="schedule-block-hdr">☀️ Afternoon Block — 3.5 Hours</div>
+      <div class="s-row"><div class="s-time">10:30–12:30</div><div class="s-act">Subject 2 — Deep reading + notes<div class="s-note">Biology preferred (memory-based)</div></div></div>
+      <div class="s-row"><div class="s-time">12:30–1:30</div><div class="s-act">Lunch + rest<div class="s-note">Lie down, no screen</div></div></div>
+      <div class="s-row"><div class="s-time">1:30–2:30</div><div class="s-act">Subject 2 — PYQ solving<div class="s-note">30+ PYQs from this chapter</div></div></div>
+      <div class="s-row"><div class="s-time">2:30–2:45</div><div class="s-act">Short break + water</div></div>
+    </div>
+    <div class="schedule-block">
+      <div class="schedule-block-hdr">🌆 Evening Block — 2 Hours</div>
+      <div class="s-row"><div class="s-time">2:45–4:45</div><div class="s-act">Subject 3 — Third subject<div class="s-note">Revise yesterday + today's chapter</div></div></div>
+      <div class="s-row"><div class="s-time">4:45–5:30</div><div class="s-act">Tea break + physical activity<div class="s-note">Walk, stretching — NO STUDY</div></div></div>
+    </div>
+    <div class="schedule-block">
+      <div class="schedule-block-hdr">🌙 Night Block — 2 Hours</div>
+      <div class="s-row"><div class="s-time">5:30–6:30</div><div class="s-act">Daily revision — yesterday's topics<div class="s-note">Flash cards, formula recall, diagrams</div></div></div>
+      <div class="s-row"><div class="s-time">6:30–7:30</div><div class="s-act">Dinner + family time</div></div>
+      <div class="s-row"><div class="s-time">7:30–8:30</div><div class="s-act">Night session — weak topics<div class="s-note">Biology diagrams preferred</div></div></div>
+      <div class="s-row"><div class="s-time">9:00 PM</div><div class="s-act">Sleep — mandatory 7–8 hours<div class="s-note">Non-negotiable for memory</div></div></div>
+    </div>
+  </div>
+  <div class="callout">
+    <strong>On Mock Test Days:</strong> Use full 3h 20min for the test under strict conditions. Use the remaining time for detailed error analysis. No regular study blocks on mock days.<br><br>
+    <strong>On Day 39:</strong> Zero new topics. Only revise summary notes and formula sheet. Sleep by 10 PM.
+  </div>
+</div>
+
+<!-- TRACKER -->
+<div id="page-tracker" class="page">
+  <h2 class="section-title">Progress Tracker</h2>
+  <p class="section-desc">Tap a day to mark it complete. Your progress is saved in your browser.</p>
+  <div class="tracker-top">
+    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px">
+      <div><div class="t-count" id="done-num">0</div><div class="t-count-lbl">days completed out of 40</div></div>
+      <button onclick="resetTracker()" style="background:none;border:1px solid var(--border);border-radius:8px;padding:8px 16px;color:var(--text3);font-family:var(--ff);font-size:13px;cursor:pointer;">Reset All</button>
+    </div>
+    <div class="t-prog-bar"><div class="t-fill" id="t-fill" style="width:0%"></div></div>
+    <div class="t-labels"><span id="t-pct">0% done</span><span>Keep going, Priya! 💪</span></div>
+  </div>
+  <div id="tracker-weeks"></div>
+  <div class="checklist-grid">
+    <div class="checklist-card"><div class="cl-title">📚 Daily Study Checklist</div><div id="study-cl"></div></div>
+    <div class="checklist-card"><div class="cl-title">💪 Daily Health Checklist</div><div id="health-cl"></div></div>
+  </div>
+</div>
+
+<!-- SCORE MAP -->
+<div id="page-score" class="page">
+  <h2 class="section-title">Score Map — 680+ Plan</h2>
+  <p class="section-desc">Exactly how Priya hits 680. Subject-wise breakdown, formula, and chapter priorities.</p>
+  <div class="score-hero">
+    <div class="score-total">
+      <div class="score-total-num">680</div>
+      <div class="score-total-label">Target out of 720</div>
+      <div style="margin-top:10px;font-size:12px;color:var(--text2)">Top 0.1% territory 🔥</div>
+    </div>
+    <div class="score-breakdown">
+      <div class="s-bar-row"><div class="s-subj" style="color:var(--red)">🧬 Biology</div><div class="s-track"><div class="s-fill" style="width:94%;background:var(--red)"></div></div><div class="s-pts">340 / 360</div></div>
+      <div class="s-bar-row"><div class="s-subj" style="color:var(--green)">⚗️ Chemistry</div><div class="s-track"><div class="s-fill" style="width:100%;background:var(--green)"></div></div><div class="s-pts">180 / 180</div></div>
+      <div class="s-bar-row"><div class="s-subj" style="color:var(--blue)">⚡ Physics</div><div class="s-track"><div class="s-fill" style="width:78%;background:var(--blue)"></div></div><div class="s-pts">160 / 180</div></div>
+      <div style="margin-top:14px;padding-top:14px;border-top:1px solid var(--border);font-size:13px;color:var(--text2)">Scoring: <strong style="color:var(--gold)">+4 correct, −1 wrong</strong> — never guess Physics randomly</div>
+    </div>
+  </div>
+  <div class="priority-grid">
+    <div class="priority-card">
+      <div class="priority-title"><span style="color:var(--red)">🧬</span> Biology Priorities (90 Q)</div>
+      <ul class="p-list">
+        <li><span style="color:var(--gold)">★★★</span>Genetics & Evolution — 8–10 Q</li>
+        <li><span style="color:var(--gold)">★★★</span>Cell Biology — 7–9 Q</li>
+        <li><span style="color:var(--gold)">★★★</span>Molecular Biology — 7–8 Q</li>
+        <li><span style="color:var(--gold)">★★★</span>Human Physiology — 7–8 Q</li>
+        <li><span style="color:var(--gold)">★★★</span>Plant Physiology — 6–8 Q</li>
+        <li><span style="color:var(--text3)">★★☆</span>Reproduction — 5–7 Q</li>
+        <li><span style="color:var(--text3)">★★☆</span>Biotechnology — 5–6 Q</li>
+        <li><span style="color:var(--text3)">★★☆</span>Ecology — 5–6 Q</li>
+        <li><span style="color:var(--text3)">★☆☆</span>Plant / Animal Kingdom — 4–5 Q</li>
+      </ul>
+    </div>
+    <div class="priority-card">
+      <div class="priority-title"><span style="color:var(--green)">⚗️</span> Chemistry Priorities (45 Q)</div>
+      <ul class="p-list">
+        <li><span style="color:var(--gold)">★★★</span>Organic Chemistry — 15–18 Q</li>
+        <li><span style="color:var(--gold)">★★★</span>Chemical Bonding — 4–5 Q</li>
+        <li><span style="color:var(--gold)">★★★</span>Coordination Compounds — 3–4 Q</li>
+        <li><span style="color:var(--gold)">★★★</span>Electrochemistry — 3–4 Q</li>
+        <li><span style="color:var(--gold)">★★★</span>Chemical Kinetics — 2–3 Q</li>
+        <li><span style="color:var(--text3)">★★☆</span>p-Block Elements — 3–4 Q</li>
+        <li><span style="color:var(--text3)">★★☆</span>d & f Block — 2–3 Q</li>
+        <li><span style="color:var(--text3)">★★☆</span>Thermodynamics — 2–3 Q</li>
+        <li><span style="color:var(--text3)">★☆☆</span>Equilibrium — 2–3 Q</li>
+      </ul>
+    </div>
+    <div class="priority-card">
+      <div class="priority-title"><span style="color:var(--blue)">⚡</span> Physics Priorities (45 Q)</div>
+      <ul class="p-list">
+        <li><span style="color:var(--gold)">★★★</span>Electrostatics — 5–6 Q</li>
+        <li><span style="color:var(--gold)">★★★</span>Modern Physics — 5–6 Q</li>
+        <li><span style="color:var(--gold)">★★★</span>Optics — 4–5 Q</li>
+        <li><span style="color:var(--gold)">★★★</span>Current Electricity — 4–5 Q</li>
+        <li><span style="color:var(--gold)">★★★</span>Laws of Motion — 3–4 Q</li>
+        <li><span style="color:var(--text3)">★★☆</span>SHM & Waves — 3–4 Q</li>
+        <li><span style="color:var(--text3)">★★☆</span>EMI & AC — 3–4 Q</li>
+        <li><span style="color:var(--text3)">★★☆</span>Rotational Motion — 2–3 Q</li>
+        <li><span style="color:var(--text3)">★☆☆</span>Work Energy Power — 2–3 Q</li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout">
+    <strong>The 680+ Math:</strong><br>
+    Biology: Attempt all 90 → 85 correct = 85×4 − 5×1 = <strong>335</strong><br>
+    Chemistry: Attempt 45 → 45 correct = 45×4 = <strong>180</strong><br>
+    Physics: Attempt 42 → 40 correct = 40×4 − 2×1 = <strong>158</strong><br>
+    <strong>Total ≈ 673–690 · Stay above 85% accuracy in Biology and you're safe every time.</strong>
+  </div>
+</div>
+
+<!-- STRATEGY -->
+<div id="page-strategy" class="page">
+  <h2 class="section-title">Winning Strategy</h2>
+  <p class="section-desc">Everything beyond topics — how to study, how to attempt, and how to stay sharp all 40 days.</p>
+  <div class="callout"><strong>The #1 Rule:</strong> NCERT is the exam. Every Biology question, every Inorganic Chemistry fact — straight from NCERT lines. Read it like scripture.</div>
+  <div class="strategy-grid">
+    <div class="s-card"><div class="s-icon">📚</div><div class="s-title">NCERT is the Bible</div><ul class="s-list"><li>80–85% NEET Bio comes directly from NCERT. Every line matters.</li><li>Never skip NCERT for shortcut notes — notes supplement, never replace.</li><li>Chemistry inorganic: NCERT first, then practice numericals.</li><li>Physics: NCERT concepts + examples + exercises = all must be completed.</li><li>Read footnotes and tables — NEET loves obscure NCERT facts.</li></ul></div>
+    <div class="s-card"><div class="s-icon">🎯</div><div class="s-title">Exam Day Attempt Strategy</div><ul class="s-list"><li><strong>Order:</strong> Biology first → Chemistry → Physics</li><li>If stuck for 60 seconds → skip and return. Never get stuck.</li><li>Never leave Biology blank — educated NCERT guess is fine.</li><li>Physics: attempt only if 80%+ confident (avoid −1 trap).</li><li>Last 20 min: review marked questions, check OMR carefully.</li><li><strong>Time:</strong> Bio 55 min · Chem 40 min · Phy 45 min · Review 20 min</li></ul></div>
+    <div class="s-card"><div class="s-icon">🧬</div><div class="s-title">Biology Power Tips</div><ul class="s-list"><li>Draw and redraw every diagram until you can do it from memory.</li><li>Make comparison tables: mitosis vs meiosis, C3 vs C4, prokaryote vs eukaryote.</li><li>Memorize all scientific names given in NCERT examples.</li><li>Exceptions are gold: CAM, C4, insectivorous plants, parasitic plants.</li><li>Read every word — questions come from examples and footnotes.</li></ul></div>
+    <div class="s-card"><div class="s-icon">⚗️</div><div class="s-title">Chemistry Power Tips</div><ul class="s-list"><li>Make a reactions notebook — every named reaction with reagents and products.</li><li>Organic: understand the mechanism, not just memorize.</li><li>Physical chem is pure numericals — 50+ practice problems per concept.</li><li>Inorganic: element-by-element comparison tables.</li><li>Revise periodic trends daily — most tested inorganic concept.</li></ul></div>
+    <div class="s-card"><div class="s-icon">⚡</div><div class="s-title">Physics Power Tips</div><ul class="s-list"><li>One master formula sheet — revise every morning for 10 minutes.</li><li>Units and dimensions can save you if you forget a formula.</li><li>High-yield: Electrostatics + Modern Physics + Optics = 20+ Q combined.</li><li>Always sanity-check answers for sign, units, and magnitude.</li><li>Past 10 years PYQs in Physics — patterns repeat heavily.</li></ul></div>
+    <div class="s-card"><div class="s-icon">🧠</div><div class="s-title">Mind & Body</div><ul class="s-list"><li><strong>Sleep 7–8 hours nightly</strong> — memory consolidates during sleep.</li><li>Drink 3+ litres of water daily — dehydration kills focus.</li><li>Walk 20 minutes daily — boosts brain blood flow significantly.</li><li>Eat well: dal, rice, fruits, nuts. Avoid junk and excess sugar.</li><li>One guilt-free 30-minute break daily. You earn it.</li></ul></div>
+    <div class="s-card"><div class="s-icon">📝</div><div class="s-title">Mock Test Strategy</div><ul class="s-list"><li>3 full mocks in Phase 3 — always under strict exam conditions.</li><li>After each mock: mark every wrong question by chapter.</li><li>Build a weakness log — revisit those chapters next day.</li><li>Compare Mock 1 vs 2 vs 3 errors — find patterns in mistakes.</li><li>Target: 170+ in Mock 3 → projects to 680+ in the real exam.</li></ul></div>
+    <div class="s-card"><div class="s-icon">🚀</div><div class="s-title">Days 37–40 Final Rules</div><ul class="s-list"><li>Day 37: Last full mock + detailed error analysis only.</li><li>Day 38: Formula sheet, reactions notebook, NCERT highlights revision.</li><li><strong>Day 39: ZERO new topics.</strong> Only summary notes. Sleep by 10 PM.</li><li>Day 40 morning: Light breakfast, reach exam centre 30 min early.</li><li>You have done 400 hours. Trust every single one of them. 🏆</li></ul></div>
+  </div>
+  <div class="callout" style="margin-top:24px">
+    <strong>Priya's Daily Non-Negotiables:</strong><br>
+    ✔ NCERT reading &nbsp;·&nbsp; ✔ 100+ MCQs &nbsp;·&nbsp; ✔ Error analysis &nbsp;·&nbsp; ✔ Formula revision &nbsp;·&nbsp; ✔ 8h sleep<br><br>
+    <strong>40 days × 10 hours = 400 hours of focused preparation.</strong> That is more than enough to score 680+ when followed sincerely. Priya, you've got this. 💛
+  </div>
+</div>
+
+<div class="footer">Built for <span>Priya</span> · NEET 2025 · Target 680+ · Every hard day was worth it 🔥</div>
+</div>
+
+<script>
+var DAYS=[
+  {day:1,phase:1,sub:'phy',lbl:'Physics',title:'Motion in a Straight Line + Laws of Motion',sum:'Kinematics equations · Graphs · Newton\'s Laws · Friction',topics:['Equations of motion, v-t and s-t graphs analysis','Relative motion, projectile motion basics','Newton\'s 3 laws — derivations & all applications','Static & kinetic friction, angle of repose, banking','20 PYQs on kinematics — timed practice']},
+  {day:2,phase:1,sub:'che',lbl:'Chemistry',title:'Some Basic Concepts + Atomic Structure',sum:'Mole concept · Equivalent weight · Bohr model · Quantum numbers',topics:['Mole concept, molar mass, % composition, stoichiometry','Empirical & molecular formula problems','Bohr\'s model — energy levels, radius formula (derivation)','Quantum numbers (n, l, m, s) — all rules and allowed values','Electronic configuration — Aufbau, Hund\'s rule, Pauli exclusion']},
+  {day:3,phase:1,sub:'bio',lbl:'Biology',title:'Cell Biology — Structure & Function',sum:'Prokaryote vs Eukaryote · Organelles · Membrane · Division',topics:['Prokaryotic vs Eukaryotic — all structural differences','All organelles: ER, Golgi, mitochondria, chloroplast, ribosome, lysosome — function + structure','Fluid mosaic model of cell membrane — all components','Cell wall composition — plant (cellulose), fungi (chitin), bacteria (peptidoglycan)','Osmosis, plasmolysis, turgidity — definitions + diagrams']},
+  {day:4,phase:1,sub:'phy',lbl:'Physics',title:'Work, Energy & Power + Rotational Motion',sum:'WEP theorems · KE/PE · Moment of Inertia · Torque',topics:['Work-energy theorem, conservative & non-conservative forces','Spring PE, elastic collision, coefficient of restitution','Moment of inertia — ring, disc, rod, solid sphere, hollow sphere','Parallel & perpendicular axes theorems — proofs + applications','Angular momentum, torque — numerical practice']},
+  {day:5,phase:1,sub:'che',lbl:'Chemistry',title:'Chemical Bonding + Periodic Table',sum:'VSEPR · Hybridization · Periodic trends · Anomalous properties',topics:['Ionic, covalent, metallic bonding — properties comparison','VSEPR theory — all molecular shapes with bond angles','Hybridization: sp, sp2, sp3, sp3d, sp3d2, sp3d3','Periodic trends: IE, EA, EN, atomic radius, oxidation states','Anomalous properties of Li, Be, N, O, F compared to period members']},
+  {day:6,phase:1,sub:'bio',lbl:'Biology',title:'Biomolecules — All Four Types + Enzymes',sum:'Carbohydrates · Proteins · Lipids · Nucleic Acids · Enzyme kinetics',topics:['Carbohydrates: monosaccharides, disaccharides, polysaccharides — structures + functions','Proteins: amino acid types, peptide bond, 1°–4° protein structure','Lipids: fats, waxes, phospholipids, steroids — functions','Nucleic acids: DNA double helix (Watson-Crick), types of RNA','Enzymes: lock-key/induced-fit, factors affecting activity, coenzymes, inhibitors']},
+  {day:7,phase:1,sub:'phy',lbl:'Physics',title:'Gravitation + Properties of Matter',sum:'Kepler\'s laws · Escape velocity · Elasticity · Viscosity · Surface tension',topics:['Kepler\'s 3 laws — proofs and derivations','Gravitational PE, escape velocity, orbital speed — derivations','Elasticity — Young\'s, Bulk, Rigidity moduli; Poisson\'s ratio','Viscosity — Poiseuille\'s law, Stokes\' law, terminal velocity','Surface tension — excess pressure in bubble/drop, capillarity formula']},
+  {day:8,phase:1,sub:'che',lbl:'Chemistry',title:'States of Matter + Thermodynamics',sum:'Gas laws · KMT · Hess\'s law · Entropy · Gibbs energy',topics:['Ideal gas law, van der Waals equation — derivation & significance','Graham\'s law, Dalton\'s law, root mean square/average speed','Hess\'s law — enthalpy calculations with examples','Bond enthalpies, heat of formation, combustion, neutralization','ΔG = ΔH – TΔS — spontaneity, equilibrium conditions']},
+  {day:9,phase:1,sub:'bio',lbl:'Biology',title:'Plant Kingdom + Animal Kingdom',sum:'Classification · Characteristics · Life cycles · All phyla',topics:['Plant kingdom: Algae, Bryophyta, Pteridophyta, Gymnosperms, Angiosperms — all features','Life cycles: haplontic, diplontic, diplohaplontic — examples for each','Animal kingdom: basis of classification (body plan, coelom, symmetry, segmentation)','All phyla Porifera → Chordata — key characters + 2 examples each','Vertebrate classes: Pisces, Amphibia, Reptilia, Aves, Mammalia — key differences']},
+  {day:10,phase:1,sub:'phy',lbl:'Physics',title:'Thermal Properties + Thermodynamics (Physics)',sum:'Heat transfer · Calorimetry · Laws of thermodynamics · Carnot engine',topics:['Thermal expansion — linear, area, volumetric coefficients & relations','Specific heat, latent heat, calorimetry numericals','Heat transfer: conduction (Fourier), convection, radiation — Newton\'s cooling law','Zeroth, First, Second law of thermodynamics — statements + applications','Carnot engine efficiency = 1 − T2/T1, COP of refrigerator']},
+  {day:11,phase:1,sub:'che',lbl:'Chemistry',title:'Equilibrium + Redox Reactions',sum:'Kc · Kp · Le Chatelier · Half-reaction method · Electrochemistry intro',topics:['Kc, Kp relation (Kp = Kc(RT)^Δn), reaction quotient Q','Degree of dissociation, common ion effect, solubility product Ksp','pH, pOH, buffer solutions — Henderson-Hasselbalch equation','Redox: oxidation number method & half-reaction method balancing','Galvanic cells, cell EMF, Nernst equation: E = E° − (RT/nF)lnQ']},
+  {day:12,phase:1,sub:'bio',lbl:'Biology',title:'Morphology + Anatomy of Flowering Plants',sum:'Root/Stem/Leaf modifications · Floral formula · Tissue systems · Cross sections',topics:['Root: tap vs fibrous, modifications (prop, stilt, pneumatophore, contractile)','Stem: underground (rhizome, bulb, corm), sub-aerial, aerial modifications','Leaf: venation types, phyllotaxy, all modifications (tendril, spine, pitcher)','Floral formula and diagrams for Fabaceae, Solanaceae, Liliaceae','Tissue systems: Epidermal, Ground, Vascular — Dicot vs Monocot cross-sections']},
+  {day:13,phase:2,sub:'phy',lbl:'Physics',title:'Oscillations + Waves',sum:'SHM · Energy in SHM · Superposition · Standing waves · Doppler',topics:['SHM: equation, velocity, acceleration, energy — graphical representation','Spring-mass system, simple pendulum, compound pendulum — period formulas','Superposition principle, beats frequency formula, resonance','Standing waves in strings: harmonics, overtones, node/antinode positions','Standing waves in pipes (open & closed), Doppler effect — all 4 cases with numericals']},
+  {day:14,phase:2,sub:'bio',lbl:'Biology',title:'Photosynthesis + Cellular Respiration',sum:'Z-scheme · Calvin cycle · Glycolysis · Krebs cycle · ETC · ATP yield',topics:['Z-scheme, photophosphorylation (cyclic & non-cyclic), P680 vs P700','Calvin cycle — reactions, RuBisCO, G3P, regeneration of RuBP','C4 pathway (Hatch-Slack) — Kranz anatomy, CO2 concentrating mechanism','CAM plants — day vs night opening of stomata','Glycolysis — all 10 steps (names, products, enzymes, ATP balance)','Krebs cycle — 8 steps, substrate-level vs oxidative phosphorylation, net ATP = 36/38']},
+  {day:15,phase:2,sub:'che',lbl:'Chemistry',title:'Organic Chemistry — Basics + Hydrocarbons',sum:'IUPAC nomenclature · Isomerism · Mechanisms · Benzene reactions',topics:['IUPAC nomenclature of all functional groups — practice 50 problems','Types of isomerism: chain, position, functional, tautomerism, optical, geometric','Reaction mechanisms: SN1 vs SN2 (conditions, stereochemistry), E1 vs E2','Alkanes: free radical halogenation mechanism, Markovnikov rule','Alkenes: addition reactions, ozonolysis; Alkynes: acidic nature, Lindlar\'s catalyst','Benzene: resonance, EAS — nitration, sulphonation, Friedel-Crafts']},
+  {day:16,phase:2,sub:'bio',lbl:'Biology',title:'Genetics — Mendelian + Chromosomal Theory',sum:'Laws of inheritance · Deviations · Chromosomal theory · Linkage · Sex determination',topics:['Mendel\'s laws — monohybrid (3:1), dihybrid (9:3:3:1), trihybrid cross ratios','Incomplete dominance (4 o\'clock), codominance (AB blood type), multiple alleles (ABO)','Chromosomal theory of inheritance — Morgan\'s experiments with Drosophila','Linkage and recombination — calculating map distance','Sex determination: XY (humans), ZW (birds), XO (grasshopper), ZO (moths)','Mutations: chromosomal (trisomy, monosomy — Down\'s, Turner\'s, Klinefelter\'s) and gene mutations']},
+  {day:17,phase:2,sub:'phy',lbl:'Physics',title:'Electrostatics',sum:'Coulomb\'s law · Electric field · Gauss\'s law · Potential · Capacitors',topics:['Coulomb\'s law, principle of superposition — vector form','Electric field due to: point charge, line charge, infinite plane, uniformly charged sphere','Gauss\'s law — apply to all symmetric charge distributions (derivations)','Electric potential, equipotential surfaces, relation E = −dV/dr','Capacitors: series/parallel combinations, energy U = ½CV², dielectric effect, Van de Graaff']},
+  {day:18,phase:2,sub:'che',lbl:'Chemistry',title:'Haloalkanes, Alcohols, Aldehydes & Ketones',sum:'SN reactions · Named reactions · Nucleophilic addition · Aldol · Carboxylic acids',topics:['Haloalkanes: SN1, SN2, elimination, Grignard reagent preparation & reactions','Alcohols: oxidation with KMnO₄, esterification, dehydration (Lucas test)','Aldehydes & ketones: nucleophilic addition, Aldol condensation mechanism','Cannizzaro reaction, Clemmensen reduction, Wolff-Kishner reduction','Carboxylic acids: esterification, decarboxylation, Hell-Volhard-Zelinsky reaction']},
+  {day:19,phase:2,sub:'bio',lbl:'Biology',title:'Molecular Biology — DNA, RNA, Gene Expression',sum:'DNA replication · Transcription · Translation · Operons · Genetic code',topics:['DNA replication: helicase, primase, DNA pol III, ligase — leading vs lagging strand, Okazaki fragments','Griffith, Avery-MacLeod-McCarty, Hershey-Chase experiments — which proved DNA is genetic material','Transcription in prokaryotes (σ factor, promoter) & eukaryotes (3 RNA polymerases, splicing)','Translation: initiation (Shine-Dalgarno), elongation (peptidyl transferase), termination','Lac operon (inducible) vs Trp operon (repressible) — regulatory mechanisms','Genetic code: 64 codons, 3 stop codons, degeneracy, universality, wobble hypothesis']},
+  {day:20,phase:2,sub:'phy',lbl:'Physics',title:'Current Electricity + Magnetic Effects of Current',sum:'Drift velocity · Kirchhoff\'s · Biot-Savart · Ampere · Cyclotron',topics:['Drift velocity, mobility, conductivity — derivations from first principles','Kirchhoff\'s laws — Wheatstone bridge (balanced condition), potentiometer, meter bridge','Biot-Savart law — magnetic field due to circular loop, solenoid (derivation)','Ampere\'s circuital law — field inside solenoid, toroid','Force on current-carrying conductors, torque on current loop, moving coil galvanometer']},
+  {day:21,phase:2,sub:'bio',lbl:'Biology',title:'Human Physiology — Digestion + Breathing + Circulation',sum:'GI enzymes · Absorption · Respiratory volumes · Cardiac cycle · ECG',topics:['Digestive system: all organs + secretions + enzymes + absorption site (small intestine specifics)','Respiratory system: mechanism (diaphragm + intercostal), all volumes (TV=500ml, IRV, ERV, RV, VC, TLC)','Transport: O₂ as oxyhaemoglobin (97%), CO₂ as bicarbonate (70%) — Bohr effect','Cardiac cycle: systole, diastole, BP (120/80), heart sounds (lubb-dupp), pacemaker SAN','Cardiac output = SV × HR; ECG — P wave, QRS, T wave significance']},
+  {day:22,phase:2,sub:'che',lbl:'Chemistry',title:'Coordination Compounds + d-Block Elements',sum:'Werner\'s theory · CFSE · Isomerism · KMnO₄ · K₂Cr₂O₇',topics:['Werner\'s theory, EAN rule, IUPAC nomenclature of coordination compounds','Crystal field theory — CFSE, high spin (weak field) vs low spin (strong field)','Types of isomerism: ionization, linkage, coordination, solvate, optical, geometrical','d-block general properties: variable oxidation states, colour, paramagnetism, catalysis','KMnO₄: preparation, reactions in acidic/basic/neutral medium; K₂Cr₂O₇: reactions']},
+  {day:23,phase:2,sub:'phy',lbl:'Physics',title:'Electromagnetic Induction + Alternating Current',sum:'Faraday\'s law · Motional EMF · LCR series · Resonance · Power factor',topics:['Faraday\'s & Lenz\'s laws — motional EMF = Bvl derivation','Self inductance (L), mutual inductance (M), energy stored = ½LI²','AC circuits: R, L, C separately + phasors + impedance in series LCR','Resonance condition (ω = 1/√LC), quality factor, bandwidth','Power in AC = Vrms Irms cosφ, power factor, transformer principle (efficiency)']},
+  {day:24,phase:2,sub:'bio',lbl:'Biology',title:'Human Physiology — Excretion + Nervous System + Endocrine',sum:'Nephron · Urine formation · Neuron · Action potential · All hormones',topics:['Structure of nephron — PCT, Loop of Henle, DCT, collecting duct — all functions','Urine formation: glomerular filtration (GFR=125ml/min), tubular reabsorption, secretion','Hormonal regulation: ADH (water reabsorption), Aldosterone (Na⁺/K⁺), ANF (diuresis)','Neuron: myelinated vs non-myelinated, resting potential (−70mV), action potential mechanism','All endocrine glands: hypothalamus, pituitary, thyroid, parathyroid, adrenal, pancreas, gonads — all hormones + function + hypo/hypersecretion disorders']},
+  {day:25,phase:2,sub:'che',lbl:'Chemistry',title:'Electrochemistry + Chemical Kinetics',sum:'Nernst equation · Kohlrausch · Rate laws · Order · Arrhenius equation',topics:['Galvanic vs electrolytic cells, standard reduction potential table usage','Nernst equation: E = E° − (0.0592/n)log Q at 25°C — cell EMF calculations','Conductance, molar conductance, Kohlrausch\'s law, applications (degree of dissociation)','Rate of reaction, order vs molecularity, integrated rate laws (zero, first, second order)','Arrhenius equation: k = Ae^(−Ea/RT) — activation energy from ln k vs 1/T graph']},
+  {day:26,phase:2,sub:'bio',lbl:'Biology',title:'Reproduction — Plants + Animals',sum:'Microsporogenesis · Double fertilization · Gametogenesis · Embryogenesis',topics:['Plant reproduction: structure of flower (all parts), microsporogenesis, megasporogenesis','Double fertilization (syngamy + triple fusion), endosperm development, embryo development','Male reproductive system: all organs + functions, spermatogenesis stages','Female reproductive system: all organs, oogenesis stages, menstrual cycle hormones','Fertilization, implantation, extraembryonic membranes, parturition — hormonal control']},
+  {day:27,phase:3,sub:'phy',lbl:'Physics',title:'Optics — Ray + Wave Optics',sum:'Mirrors · Lenses · TIR · Young\'s DSE · Diffraction · Polarization',topics:['Mirror formula, lens formula, power, lens maker\'s equation — numericals','Refraction through prism, deviation, minimum deviation condition','Total internal reflection — critical angle, optical fibre applications','Young\'s double slit — fringe width β = λD/d, path difference = nλ (bright), (2n-1)λ/2 (dark)','Single slit diffraction (central maximum width = 2λ/a), Brewster\'s law, Malus\'s law']},
+  {day:28,phase:3,sub:'che',lbl:'Chemistry',title:'p-Block Elements — Groups 13 to 18',sum:'Properties · Oxides · Hydrides · Oxoacids · Noble gas compounds',topics:['Group 13: Boron (allotropes, borax, boric acid), Aluminium (aluminothermy, reactions)','Group 14: Carbon allotropes (diamond, graphite, fullerene), silicates, silicones','Group 15: Nitrogen (N₂ fixation, NH₃, HNO₃ by Ostwald), Phosphorus allotropes','Group 16: Oxygen (allotropy, ozone), Sulphur allotropes, H₂SO₄ (contact process)','Group 17: Halogen trends, interhalogen compounds, oxoacids of chlorine','Group 18: properties, uses, xenon fluorides & oxides']},
+  {day:29,phase:3,sub:'bio',lbl:'Biology',title:'Evolution + Ecology',sum:'Darwin · Hardy-Weinberg · Speciation · Ecosystem · Biogeochemical cycles',topics:['Theories: Lamarck (use & disuse), Darwin (natural selection), Modern synthetic theory','Hardy-Weinberg equilibrium — factors disturbing it (mutation, migration, selection, drift)','Speciation: allopatric (geographical isolation), sympatric — examples of each','Ecosystem: biotic + abiotic components, food chain, food web, ecological pyramid (energy, biomass, number)','Biogeochemical cycles: Carbon (burning, photosynthesis, respiration), Nitrogen (fixation, nitrification, denitrification), Phosphorus, Water','Succession: primary (Hydrarch, Xerarch), secondary; productivity (GPP, NPP, R = GPP − NPP)']},
+  {day:30,phase:3,sub:'phy',lbl:'Physics',title:'Modern Physics — Dual Nature + Atoms + Nuclei',sum:'Photoelectric effect · de Broglie · Bohr model · Radioactivity · Fission/Fusion',topics:['Photoelectric effect — work function, threshold frequency, stopping potential, Einstein\'s equation','de Broglie hypothesis (λ = h/mv), Davisson-Germer experiment (verification)','Bohr model — energy E = −13.6/n² eV, radius r = 0.529n² Å, hydrogen spectrum series','Radioactivity: α, β, γ decay — laws, Q-value, decay constant λ = 0.693/t½','Half life, mean life (τ = 1.44 t½), activity A = λN; nuclear fission & fusion — mass defect, binding energy']},
+  {day:31,phase:3,sub:'che',lbl:'Chemistry',title:'Amines + Polymers + Everyday Chemistry',sum:'Gabriel synthesis · Diazonium · Polymer types · Drug-receptor interaction',topics:['Amines: basicity (order), preparation by Gabriel synthesis, Hofmann bromamide degradation','Diazonium salts — Sandmeyer reaction (CuCl/CuBr), Balz-Schiemann (BF₄⁻)','Polymers: addition (free radical, cationic, anionic), condensation, natural vs synthetic, uses','Chemistry in everyday life: analgesics (aspirin, ibuprofen), tranquilizers, antiseptics, disinfectants, antacids, antihistamines','Vitamins (fat-soluble A,D,E,K vs water-soluble B,C), hormones — deficiency diseases']},
+  {day:32,phase:3,sub:'bio',lbl:'Biology',title:'Biotechnology + Human Health & Disease',sum:'rDNA · PCR · Transgenic organisms · Immunity · Vaccines · AIDS · Cancer',topics:['rDNA technology: restriction enzymes (EcoRI), vectors (plasmid pBR322, λ phage), cloning steps','PCR: 3 steps (denaturation, annealing, extension), Taq polymerase, applications','Gel electrophoresis, Southern blotting, ELISA — principles','Transgenic organisms: Bt cotton (cry gene), golden rice (β-carotene), humulin (insulin)','Innate vs adaptive (humoral + cell-mediated) immunity, primary & secondary response','Vaccines, monoclonal antibodies; AIDS (HIV life cycle), cancer (proto-oncogenes), drugs & alcohol abuse']},
+  {day:33,phase:3,sub:'test',lbl:'Mock Test',title:'Full Mock Test #1 — 3 Hours 20 Minutes',sum:'180 questions · Strict exam conditions · Physics + Chemistry + Biology',topics:['Physics: 45 Q · Chemistry: 45 Q · Biology: 90 Q','Take under strict exam-like conditions — no breaks, no phone, no hints','After test: mark every wrong question by chapter','Spend 2 hours on error analysis & targeted concept revision','Prepare weak chapter list for Day 34 revision']},
+  {day:34,phase:3,sub:'rev',lbl:'Revision',title:'Weak Chapter Revision — Mock 1 Error Analysis',sum:'Focus on wrong concepts · Formula sheets · Mind maps · Targeted MCQs',topics:['List top 10 weak topics from Mock 1 error sheet','Re-read NCERT section for each weak topic','Make formula sheet / flash cards for each weak topic','Solve 20 focused MCQs per weak topic — PYQs preferred','End of day: re-attempt all wrong Mock 1 questions']},
+  {day:35,phase:3,sub:'test',lbl:'Mock Test',title:'Full Mock Test #2 — 3 Hours 20 Minutes',sum:'Different paper · Compare errors with Mock 1 · Track timing per section',topics:['Use NTA previous year paper (different year from Mock 1)','Track time: max 40 min Physics, 40 min Chem, 60 min Bio, 20 min review','Error analysis — compare weak topics with Mock 1 errors','Identify patterns: calculation error vs concept gap vs silly mistakes','Update weak topics list for final Phase 4 revision']},
+  {day:36,phase:3,sub:'rev',lbl:'Revision',title:'NCERT Line-by-Line Biology Mega Revision',sum:'80% of NEET Bio is straight from NCERT — read every single word',topics:['Class 11 Bio NCERT Ch 1–22 — highlight every bold term and fact','Class 12 Bio NCERT Ch 1–16 — pay attention to tables and exceptions','Make 1-page chapter summary for each chapter','Revise all NCERT diagrams: cell, nephron, heart, flower, embryo — draw from memory','Note every NCERT exception: C4 vs CAM, insectivorous plants, parasitic plants']},
+  {day:37,phase:4,sub:'test',lbl:'Mock Test',title:'Full Mock Test #3 — Final Mock + Target Score Analysis',sum:'Simulate real exam · Calculate projected score · Build final cheat sheet',topics:['Full 3h 20min mock — most strict conditions yet','Calculate score: +4 correct, −1 wrong → target 170+ to project 680+','Final error analysis — note all weak spots','Make a 2-page final cheat sheet: formulas + named reactions + diagrams + exceptions','If score < 160 in mock: focus weak chapters in Day 38 sessions']},
+  {day:38,phase:4,sub:'rev',lbl:'Revision',title:'Formula Sheet + High-Yield Facts Revision',sum:'All formulas · Named reactions · NCERT bold lines · 50 PYQs',topics:['Physics: complete formulas on one A4 sheet — memorize every equation','Chemistry: all named reactions, reagents, conditions, products; IUPAC revision','Biology: all diagrams from memory, all exceptions, NCERT bold lines','Solve 50 PYQs across all subjects — only previously unsolved ones','Sleep exactly 8 hours tonight — no late-night studying at all']},
+  {day:39,phase:4,sub:'rev',lbl:'Revision',title:'Light Revision + Mental Preparation',sum:'Zero new topics · Confidence building · Pack bag · Early sleep',topics:['Only revise formula sheet and 1-page chapter summaries — nothing new','Solve 20–30 easiest PYQs (ones you know) just to build confidence','Pack admit card (printed), ID proof, 2 pens, pencil, geometry box, water bottle','Have a proper dinner — eat something familiar and comforting','Sleep by 10 PM — wake up at 6 AM fresh and ready to conquer 🎯']},
+  {day:40,phase:4,sub:'test',lbl:'EXAM DAY',title:'🎯 NEET 2025 — Go Get 680+, Priya!',sum:'You have done 400 hours of work. Every difficult day has led to this. Trust yourself.',topics:['Wake up 2.5 hours before reporting time — light breakfast (no heavy food)','Reach exam centre 30 minutes early — stay calm and composed','Strategy: Biology first → Chemistry → Physics (highest marks first)','In exam: skip if stuck, mark for review, never leave Biology questions blank','Time: Biology 55 min → Chemistry 40 min → Physics 45 min → Review 20 min','BELIEVE IN YOURSELF — 40 days × 10 hours of hard work pays off TODAY! 🏆']},
+];
+
+var BC={phy:'phy-badge',che:'che-badge',bio:'bio-badge',rev:'rev-badge',test:'test-badge',mix:'mix-badge'};
+var delay=0;
+
+function buildCard(d){
+  delay+=35;
+  var bc=BC[d.sub]||'mix-badge';
+  var topics=d.topics.map(t=>`<div class="topic-item"><div class="topic-dot"></div><div>${t}</div></div>`).join('');
+  return`<div class="day-card" data-sub="${d.sub}" style="animation-delay:${delay}ms" onclick="toggleCard(this)">
+    <div class="day-card-top">
+      <div class="day-card-row1"><span class="day-label-small">DAY ${d.day}</span><span class="subject-badge ${bc}">${d.lbl}</span></div>
+      <div class="day-title">${d.title}</div>
+      <div class="day-summary">${d.sum}</div>
+    </div>
+    <hr class="day-divider">
+    <div class="day-topics-list">${topics}</div>
+    <div class="day-expand"><span class="exp-txt">Tap to expand</span>&nbsp;<span class="exp-arr">▼</span></div>
+  </div>`;
+}
+
+DAYS.forEach(d=>{
+  var g=document.getElementById('grid'+d.phase);
+  if(g)g.innerHTML+=buildCard(d);
+});
+
+function toggleCard(el){
+  el.classList.toggle('open');
+  var t=el.querySelector('.exp-txt');
+  if(t)t.textContent=el.classList.contains('open')?'Tap to collapse':'Tap to expand';
+}
+
+function showPage(id,btn){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
+  document.getElementById('page-'+id).classList.add('active');
+  btn.classList.add('active');
+  window.scrollTo({top:document.querySelector('.sticky-nav').offsetTop-5,behavior:'smooth'});
+}
+
+function scrollTo2(id){
+  var el=document.getElementById(id);
+  if(el)el.scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+function filterDays(sub,btn){
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.day-card').forEach(c=>{
+    c.style.display=(sub==='all'||c.dataset.sub===sub)?'':'none';
+  });
+}
+
+// TRACKER
+var done={};
+try{done=JSON.parse(localStorage.getItem('priya_neet_40')||'{}');}catch(e){}
+
+var wDefs=[
+  {lbl:'WEEK 1 — Days 1–7',r:[1,7]},
+  {lbl:'WEEK 2 — Days 8–14',r:[8,14]},
+  {lbl:'WEEK 3 — Days 15–21',r:[15,21]},
+  {lbl:'WEEK 4 — Days 22–28',r:[22,28]},
+  {lbl:'WEEK 5 — Days 29–35',r:[29,35]},
+  {lbl:'FINAL PUSH — Days 36–40',r:[36,40]}
+];
+
+var wc=document.getElementById('tracker-weeks');
+wDefs.forEach(w=>{
+  var h=`<div class="week-sec"><div class="w-label">${w.lbl}</div><div class="days-row">`;
+  for(var d=w.r[0];d<=w.r[1];d++){
+    h+=`<div class="d-cell${done[d]?' done':''}" data-d="${d}" onclick="toggleDay(${d},this)">${d}<div class="d-tick">${done[d]?'✓':''}</div></div>`;
+  }
+  h+='</div></div>';
+  wc.innerHTML+=h;
+});
+
+function toggleDay(d,el){
+  done[d]=!done[d];
+  el.classList.toggle('done',done[d]);
+  el.querySelector('.d-tick').textContent=done[d]?'✓':'';
+  try{localStorage.setItem('priya_neet_40',JSON.stringify(done));}catch(e){}
+  updateTracker();
+}
+
+function updateTracker(){
+  var n=Object.values(done).filter(Boolean).length;
+  var pct=Math.round(n/40*100);
+  document.getElementById('done-num').textContent=n;
+  document.getElementById('t-fill').style.width=pct+'%';
+  document.getElementById('t-pct').textContent=pct+'% done';
+}
+updateTracker();
+
+function resetTracker(){
+  if(!confirm('Reset all progress?'))return;
+  done={};
+  try{localStorage.removeItem('priya_neet_40');}catch(e){}
+  document.querySelectorAll('.d-cell').forEach(el=>{el.classList.remove('done');el.querySelector('.d-tick').textContent='';});
+  updateTracker();
+}
+
+function buildCL(cid,items){
+  var c=document.getElementById(cid);
+  items.forEach(txt=>{
+    var d=document.createElement('div');
+    d.className='c-item';
+    d.innerHTML=`<div class="c-box"><span class="c-check">✓</span></div><div class="c-text">${txt}</div>`;
+    d.onclick=()=>d.classList.toggle('checked');
+    c.appendChild(d);
+  });
+}
+buildCL('study-cl',['Read NCERT (minimum 2 chapters today)','Completed 100+ MCQs today','Analysed every single wrong answer','Revised yesterday\'s topics (30 min)','Updated formula / reaction notebook','Solved previous year questions (PYQs)','Took proper meal and rest breaks']);
+buildCL('health-cl',['Drank 3+ litres of water today','Slept 7–8 hours last night','20 min walk or physical activity','Had proper breakfast and lunch','Took one guilt-free break','No social media during study hours','Went to bed on time tonight']);
+</script>
+</body>
+</html>
